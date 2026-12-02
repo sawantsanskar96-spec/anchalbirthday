@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aanchalll's Little Universe 🌷</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="petals" aria-hidden="true"></div>
+<button id="music-btn" aria-label="Play or pause music">♪</button>
+<div id="toast" role="status"></div>
+
+<!-- OPENING -->
+<section id="screen-intro" class="screen active">
+  <div class="paper card center">
+    <div class="tape"></div>
+    <div class="lily">🌸</div>
+    <h1>Aanchalll's Little Universe ♡</h1>
+    <p class="sub">To the girl who makes ordinary days feel a little more special.</p>
+    <p class="hand">Someone has prepared a tiny universe just for you. Ready for a little adventure, pretty girl?</p>
+    <button id="start-btn" class="btn">START MY BIRTHDAY ADVENTURE ♡</button>
+  </div>
+</section>
+
+<!-- ACT 1 -->
+<section id="screen-quest" class="screen">
+  <div class="paper card">
+    <h2>Act 1 · The Birthday Quest</h2>
+    <div class="keys" id="keys"></div>
+    <div class="bar"><span id="bar-fill"></span></div>
+    <p id="mission-indicator" class="hand"></p>
+    <div id="mission-box"></div>
+    <div id="quest-done" hidden>
+      <div class="keys big" id="keys-done"></div>
+      <p class="hand">LOOK AT YOU, BIRTHDAY GIRL! Five missions, five keys and one very smart girl.</p>
+      <button id="unlock-btn" class="btn">UNLOCK THE MUSEUM 🌷</button>
+    </div>
+  </div>
+</section>
+
+<!-- ACT 2 -->
+<section id="screen-museum" class="screen">
+  <header class="center">
+    <h2 class="big">THE MUSEUM OF AANCHALLL</h2>
+    <p class="sub">A collection of little things that make one particular person very special.</p>
+  </header>
+  <div id="rooms" class="rooms"></div>
+  <p id="secret-hint" class="hand center"></p>
+  <div class="center"><button id="secret-btn" class="btn" hidden>OPEN THE SECRET ROOM ♡</button></div>
+  <div class="center"><button id="museum-back" class="btn ghost">← Back to the quest</button></div>
+</section>
+
+<!-- SECRET ROOM -->
+<section id="screen-letter" class="screen">
+  <h2 class="big center">TO MY FAVOURITE GIRL, AANCHALLL ♡</h2>
+  <div class="envelope" id="envelope"><div class="flap"></div><span>Tap to open 💌</span></div>
+  <div class="paper letter" id="letter" hidden>
+    <div class="tape"></div>
+    <div id="letter-text"></div>
+    <p class="sign">— Yours, always ❤️</p>
+    <p class="small">🎙️ A little voice message for you</p>
+    <audio id="voice" controls preload="none"></audio>
+    <p id="voice-note" class="small"></p>
+    <p class="hand center">Happy Birthday, Aanchalll. 🌷 Your whole universe loves you.</p>
+  </div>
+  <div class="center"><button id="letter-back" class="btn ghost">← Back to the museum</button></div>
+</section>
+
+<!-- MODALS -->
+<div id="room-modal" class="modal" hidden>
+  <div class="modal-body paper">
+    <button class="close" data-close="room-modal" aria-label="Close">✕</button>
+    <h2 id="room-title"></h2>
+    <p id="room-intro" class="hand"></p>
+    <div id="room-content"></div>
+    <button class="btn ghost" data-close="room-modal">← Back to museum</button>
+  </div>
+</div>
+<div id="lightbox" class="modal" hidden>
+  <div class="modal-body lb">
+    <button class="close" data-close="lightbox" aria-label="Close">✕</button>
+    <div id="lb-img"></div>
+    <p id="lb-cap" class="hand"></p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
